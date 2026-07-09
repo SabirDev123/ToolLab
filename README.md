@@ -44,16 +44,9 @@ Welcome to **ToolLab**, a growing collection of tiny desktop experiments, novelt
 
 ## Planned
 
-* 🚗 Random Engine Revs
+* 🚗 Random Engine Sounds
 * 🪙 Coin Flip
-* 🎲 Dice Roller
 * 🎯 Random Number Generator
-* 🎨 Random Color Generator
-* 🎉 Confetti Cannon
-* 🎺 Air Horn
-* 🎰 Slot Machine
-* 💥 Do Not Press Button
-* 🎭 Magic 8-Ball
 * ...and many more.
 
 > [!TIP]
@@ -100,8 +93,7 @@ Each tool may include its own images, sounds, and other assets.
 
 # 💻 Requirements
 
-* .NET SDK
-* A C# compiler
+* .NET SDK 8.0 or later.
 * Windows, macOS, or Linux
 
 Recommended IDEs:
